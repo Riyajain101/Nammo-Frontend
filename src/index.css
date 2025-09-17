@@ -1,0 +1,13 @@
+@font-face {
+    font-family: "DIN";
+    src: url("../src/assets/fonts/DIN2014-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "DIN Alternate Black";
+    src: url("../src/assets/fonts/DIN\ BlackAlternate.ttf") format("truetype");
+    font-weight: 900;
+    font-style: normal;
+}
