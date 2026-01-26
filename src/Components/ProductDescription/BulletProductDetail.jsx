@@ -1,18 +1,14 @@
-import { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom";
 import ProductCard from "./ProductCard";
 import BulletSpecsBox from "./BulletSpecsBox";
 import BulletProductBox from "./BulletProductBox";
 import "../../assets/css/BulletProductDetail.css";
 import LargeCaliberSpecsBox from "./LargeCaliberSpecsBox";
 import BulletLabel from "./BulletLabel";
-import { useProductContext } from '../../context/ProductProvider';
+import { useProductContext } from '../../context/ProductContext';
 import { useProductNavigation } from "../../hooks/useProductNavigation";
 
 const BulletProductDetail = () => {
-  const navigate = useNavigate();
   const {
-    selectedProductId,
     product, groupedSpecs
 
   } = useProductContext(); 
@@ -21,10 +17,6 @@ const BulletProductDetail = () => {
   const isLargeCaliber = product?.data?.caliber === "LARGE CALIBER AMMUNITION";
   const {  handleNavigate } = useProductNavigation();
 
-
-  useEffect(() => {
-    setCurrentProductId(selectedProductId);
-  }, [selectedProductId]);
 
   return (
     <div className="nammo-background">

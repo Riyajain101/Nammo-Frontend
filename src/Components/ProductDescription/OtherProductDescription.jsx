@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import React from "react";
 import "../../assets/css/OtherProductDescription.css";
 
 const OtherProductDescription=({ product })=> {

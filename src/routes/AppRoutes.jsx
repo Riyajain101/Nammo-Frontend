@@ -8,13 +8,11 @@ import BulletViewPage from "../Components/viewer/BulletViewPage";
 import { Home } from "../Components/home/Home";
 import AboutUs from "../Components/home/AboutUs";
 import CoreBusiness from "../Components/home/CoreBusiness";
-// import CreateProduct from "../Components/create/CreateProduct";
-// import OtherProducts from "../Components/ProductDescription/OtherProducts";
-// import Variants from "../Components/ProductDescription/Variants";
-// import OtherProductWithMission from "../Components/ProductDescription/OtherProductWithMission";
+
 import PageLoader from "../loader/PageLoader";
 
-const AppRoutes = () => {
+const 
+AppRoutes = () => {
   const [loading, setLoading] = useState(true);
   const location = useLocation();
 

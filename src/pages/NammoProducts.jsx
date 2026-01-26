@@ -1,6 +1,6 @@
 
 import React from "react";
-import { useProductContext } from "../context/ProductProvider";
+import { useProductContext } from "../context/ProductContext";
 import Tabs from "../Components/home/Tabs";
 import Footer from "../Components/common/Footer";
 import Navbar from "../Components/common/Navbar";

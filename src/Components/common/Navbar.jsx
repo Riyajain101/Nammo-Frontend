@@ -4,7 +4,7 @@ import "../../assets/css/Navbar.css";
 import { useLocation, useNavigate } from "react-router-dom";
 import nammoLogo from "../../assets/images/NammoLogo.png";
 import homeIconWhite from "../../assets/images/Home.png"; 
-import { useProductContext } from "../../context/ProductProvider"; 
+import { useProductContext } from "../../context/ProductContext";
 
 
 const customNavcss = {

@@ -1,7 +1,7 @@
-import { useProductContext } from '../../context/ProductProvider';
+import { useProductContext } from '../../context/ProductContext';
 
 const OtherProducts = () => {
-  const { selectedProductId ,product} = useProductContext();
+  const {product} = useProductContext();
 
   const productData = product?.data;
 

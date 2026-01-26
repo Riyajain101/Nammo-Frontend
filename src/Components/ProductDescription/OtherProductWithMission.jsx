@@ -1,7 +1,5 @@
 
-import { useState, useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
-import { useProductContext } from '../../context/ProductProvider';
+import { useProductContext } from '../../context/ProductContext';
 
 import ProductCard from './ProductCard';
 import OtherProductDescription from './OtherProductDescription';
@@ -12,20 +10,13 @@ import { useProductNavigation } from '../../hooks/useProductNavigation';
 
 function OtherProductWithMission() {
 
-  const navigate = useNavigate();
     const { 
-    selectedProductId, 
    
     loading,
     product 
   } = useProductContext();
 
   const { handleNavigate } = useProductNavigation();
-
-
-  useEffect(() => {
-    setCurrentProductId(selectedProductId);
-  }, [selectedProductId]);
 
 
   if (loading) return <PageLoader />;

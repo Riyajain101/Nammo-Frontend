@@ -1,16 +1,19 @@
-import { createContext, useContext, useState, useEffect } from "react";
-import { useNavigate, useParams, useLocation, matchPath } from "react-router-dom";
+import { useState, useEffect } from "react";
+import {
+  useNavigate,
+  useParams,
+  useLocation,
+  matchPath,
+} from "react-router-dom";
 import { getProducts, getProductById } from "../service/productService";
-
-
-const ProductContext = createContext();
+import { getCaliberOrder } from "../utils/ProductUtils";
+import { ProductContext } from "./ProductContext";
 
 export const ProductProvider = ({ children }) => {
-   const {  productId } = useParams();
+  const { productId } = useParams();
   const navigate = useNavigate();
   const location = useLocation();
-  const [activeTab, setActiveTab] = useState("SMALL CALIBER"); 
-
+  const [activeTab, setActiveTab] = useState("SMALL CALIBER");
 
   const [selectedProductId, setSelectedProductId] = useState(productId || null);
   const [allProducts, setAllProducts] = useState([]);
@@ -19,20 +22,7 @@ export const ProductProvider = ({ children }) => {
   const [groupedSpecs, setGroupedSpecs] = useState({});
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
-const [caliberName, setCaliberName] = useState(null);
-
-  
-  const getCaliberOrder = (caliberStr = "") => {
-  if (caliberStr === "SMALL CALIBER AMMUNITION") return 0;
-  if (caliberStr === "MEDIUM CALIBER AMMUNITION") return 1;
-  if (caliberStr === "LARGE CALIBER AMMUNITION") return 2;
-  if (caliberStr === "SHOULDER FIRED SYSTEMS CALIBER AMMUNITION") return 3;
-  if (caliberStr === "OTHER PRODUCTS AND SERVICES CALIBER AMMUNITION") return 4;
-  return Number.MAX_SAFE_INTEGER;
-};
-
-
-
+  const [caliberName, setCaliberName] = useState(null);
 
   useEffect(() => {
     if (productId) {
@@ -49,8 +39,14 @@ const [caliberName, setCaliberName] = useState(null);
         setAllProducts(fullList);
 
         const simplifiedList = fullList
-          .map((p) => ({ id: p.id, caliber: p.caliber || "", name: (p.caliber || "").trim() }))
-          .sort((a, b) => getCaliberOrder(a.caliber) - getCaliberOrder(b.caliber));
+          .map((p) => ({
+            id: p.id,
+            caliber: p.caliber || "",
+            name: (p.caliber || "").trim(),
+          }))
+          .sort(
+            (a, b) => getCaliberOrder(a.caliber) - getCaliberOrder(b.caliber)
+          );
 
         setSimplifiedProducts(simplifiedList);
       })
@@ -106,13 +102,10 @@ const [caliberName, setCaliberName] = useState(null);
       .finally(() => setLoading(false));
   }, [selectedProductId]);
 
-  
   const handleProductClick = (productId) => {
-  setSelectedProductId(productId);
-  navigate(`/products/${productId}`);
-};
-
-
+    setSelectedProductId(productId);
+    navigate(`/products/${productId}`);
+  };
 
   const handleBackToList = () => {
     setSelectedProductId(null);
@@ -129,13 +122,13 @@ const [caliberName, setCaliberName] = useState(null);
     }
   };
 
-useEffect(() => {
-  if (product?.data?.caliber) {
-    setCaliberName(product.data.caliber);
-  } else {
-    setCaliberName(null); 
-  }
-}, [product]);
+  useEffect(() => {
+    if (product?.data?.caliber) {
+      setCaliberName(product.data.caliber);
+    } else {
+      setCaliberName(null);
+    }
+  }, [product]);
 
   return (
     <ProductContext.Provider
@@ -150,7 +143,7 @@ useEffect(() => {
         simplifiedProducts,
         loading,
         error,
-         handleProductClick,
+        handleProductClick,
         handleBackToList,
         caliberName,
       }}
@@ -159,9 +152,3 @@ useEffect(() => {
     </ProductContext.Provider>
   );
 };
-
- export const useProductContext = () => useContext(ProductContext);
-
-
-
-

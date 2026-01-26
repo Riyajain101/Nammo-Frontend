@@ -1,7 +1,6 @@
 
 import { useEffect, useState } from "react";
-import { useNavigate, useParams } from "react-router-dom";
-import { useProductContext } from "../../context/ProductProvider";
+import { useProductContext } from "../../context/ProductContext";
 import "../../assets/css/Tabs.css";
 
 const tabs = [
@@ -12,7 +11,6 @@ const tabs = [
   "OTHER PRODUCTS AND SERVICES",
 ];
 
-
 const chunkArray = (arr, size) => {
   const result = [];
   for (let i = 0; i < arr.length; i += size) {
@@ -22,7 +20,6 @@ const chunkArray = (arr, size) => {
 };
 
 export default function Tabs() {
-  const navigate = useNavigate();
   const [hoveredId, setHoveredId] = useState(null);
 
   const { allProducts, activeTab, setActiveTab, handleProductClick } =
