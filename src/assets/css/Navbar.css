@@ -1,0 +1,100 @@
+.global-back-button:hover {
+    text-decoration: underline;
+}
+
+.custom-navbar {
+    background-color: transparent !important;
+    padding: 0 55px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-section {
+    background-color: #003764;
+    color: white;
+    font-weight: bolder;
+    font-size: 22px;
+    padding: 15px 40px;
+    padding-left: 90px;
+    height: 75px;
+    width: 610px;
+    clip-path: polygon(0% 0%, 100% 0%, 90% 100%, 10% 100%);
+    display: flex;
+    align-items: center;
+    letter-spacing: 1px;
+}
+
+.circle {
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 50%;
+    margin-left: 8px;
+}
+
+.menu-section {
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.menu-section i {
+    font-size: 16px;
+}
+
+*/ .custom-navbar {
+    background-color: transparent !important;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-and-back-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.logo-section {
+    background-color: #002f5f;
+    color: white;
+    font-weight: bolder;
+    font-size: 22px;
+    padding: 15px 40px;
+    padding-left: 130px;
+    height: 100%;
+    width: 800px;
+    clip-path: polygon(0% 0%, 100% 0%, 86% 100%, 14% 100%);
+    display: flex;
+    align-items: center;
+    letter-spacing: 1px;
+}
+
+.global-back-button {
+    background: transparent;
+    border: none;
+    color: #0a3a82;
+    font-weight: bold;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0;
+    margin-top: 45px;
+    margin-left: 30px;
+}
+
+.caliber-label {
+    font-weight: 400;
+    font-family: DIN;
+    font-size: 20px;
+    padding: 40px 140px 30px 120px;
+    clip-path: polygon(21% 0%, 100% 0%, 79% 100%, 0% 100%);
+    letter-spacing: 0px;
+    margin-left: -140px;
+}

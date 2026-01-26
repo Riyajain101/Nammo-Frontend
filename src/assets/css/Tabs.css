@@ -1,0 +1,273 @@
+    .tabs-container {
+        padding: 20px 60px;
+        flex-grow: 1;
+    }
+    
+    .section-title {
+        padding-top: 20px;
+        font-size: 35px;
+        font-weight: 700;
+        color: #002f5f;
+        letter-spacing: 1px;
+    }
+    
+    .tabs {
+        display: flex;
+        gap: 10px;
+        margin-top: 30px;
+        margin-bottom: 20px;
+    }
+    
+    .tab-item {
+        padding: 10px 20px;
+        cursor: pointer;
+        font-size: 13px;
+        font-weight: bold;
+        text-align: center;
+        transition: 0.3s all;
+        transform: skewX(-36deg);
+        position: relative;
+        margin-right: -10px;
+        opacity: 60%;
+    }
+    
+    .tab-item span {
+        display: inline-block;
+        transform: skewX(36deg);
+    }
+    
+    .tab-item[data-tab="SMALL CALIBER"] {
+        background-color: #000000;
+        color: #FFFFFF;
+        font-size: 14px;
+        font-weight: 400;
+        font-family: DIN;
+    }
+    
+    .tab-item[data-tab="MEDIUM CALIBER"] {
+        background-color: #ADD2A9;
+        color: #003764;
+        font-size: 14px;
+        font-weight: 400;
+        font-family: DIN;
+    }
+    
+    .tab-item[data-tab="LARGE CALIBER"] {
+        background-color: #7399c6;
+        color: #003764;
+        font-size: 14px;
+        font-weight: 400;
+        font-family: DIN;
+    }
+    
+    .tab-item[data-tab="SHOULDER FIRED SYSTEMS"] {
+        background-color: #ece67A;
+        color: #003764;
+        font-size: 14px;
+        font-weight: 400;
+        font-family: DIN;
+    }
+    
+    .tab-item[data-tab="OTHER PRODUCTS AND SERVICES"] {
+        background-color: #6D9DA4;
+        color: black;
+        font-size: 14px;
+        font-weight: 400;
+        font-family: DIN;
+    }
+    
+    .tab-item.active-tab {
+        font-weight: 900;
+        border-bottom: none;
+        filter: brightness(100%);
+        opacity: 100% !important;
+    }
+    
+    .product-grid {
+        display: flex;
+        gap: 110px;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        white-space: nowrap;
+        margin-top: 20px;
+        padding-bottom: 10px;
+    }
+    
+    .product-grid::-webkit-scrollbar {
+        height: 8px;
+    }
+    
+    .product-grid::-webkit-scrollbar-thumb {
+        background-color: #ccc;
+        border-radius: 4px;
+    }
+    
+    .product-grid::-webkit-scrollbar-track {
+        background-color: #f1f1f1;
+    }
+    
+    .product-column {
+        list-style: none;
+        padding-left: 0;
+        margin: 0;
+        color: #0a3a82;
+        font-size: 13px;
+        line-height: 2.6;
+        flex: 1;
+        max-width: 350px;
+    }
+    
+    .product-column li:hover {
+        color: #d52b1e;
+        text-decoration: underline;
+    }
+    
+    .n-title {
+        position: relative;
+        font-size: 48px;
+        font-weight: bold;
+        color: #0a3a82;
+        display: inline-block;
+        margin-bottom: 30px;
+        padding-bottom: 5px;
+        font-family: DIN Alternate Black;
+        font-weight: 900;
+    }
+    
+    .tabs-container {
+        padding: 20px 60px;
+        flex-grow: 1;
+    }
+    
+    .section-title {
+        padding-top: 20px;
+        font-size: 35px;
+        font-weight: 700;
+        color: #002f5f;
+        letter-spacing: 1px;
+    }
+    
+    .tabs {
+        display: flex;
+        gap: 10px;
+        margin-top: 30px;
+        margin-bottom: 20px;
+    }
+    
+    .tab-item {
+        padding: 10px 20px;
+        cursor: pointer;
+        font-size: 13px;
+        font-weight: bold;
+        text-align: center;
+        transition: 0.3s all;
+        transform: skewX(-36deg);
+        position: relative;
+        margin-right: -10px;
+        opacity: 60%;
+    }
+    
+    .tab-item span {
+        display: inline-block;
+        transform: skewX(36deg);
+    }
+    
+    .tab-item[data-tab="SMALL CALIBER"] {
+        background-color: #000000;
+        color: #FFFFFF;
+        font-size: 14px;
+        font-weight: 400;
+        font-family: DIN;
+    }
+    
+    .tab-item[data-tab="MEDIUM CALIBER"] {
+        background-color: #338E2966;
+        ;
+        color: #003764;
+    }
+    
+    .tab-item[data-tab="LARGE CALIBER"] {
+        background-color: #7399c6;
+        color: #003764;
+    }
+    
+    .tab-item[data-tab="SHOULDER FIRED SYSTEMS"] {
+        background-color: #ece67A;
+        color: #003764;
+    }
+    
+    .tab-item[data-tab="OTHER PRODUCTS AND SERVICES"] {
+        background-color: #6D9DA4;
+        color: #FFFFFF;
+    }
+    
+    .tab-item.active-tab {
+        font-weight: 900;
+        border-bottom: none;
+        filter: brightness(100%);
+        opacity: 100% !important;
+    }
+    
+    .product-grid {
+        display: flex;
+        gap: 110px;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        white-space: nowrap;
+        margin-top: 20px;
+        padding-bottom: 10px;
+    }
+    
+    .product-grid::-webkit-scrollbar {
+        height: 8px;
+    }
+    
+    .product-grid::-webkit-scrollbar-thumb {
+        background-color: #ccc;
+        border-radius: 4px;
+    }
+    
+    .product-grid::-webkit-scrollbar-track {
+        background-color: #f1f1f1;
+    }
+    
+    .product-column {
+        list-style: none;
+        padding-left: 0;
+        margin: 0;
+        color: #003764;
+        line-height: 2.6;
+        flex: 1;
+        max-width: 350px;
+        font-family: DIN;
+        font-size: 14px;
+        font-weight: 400;
+    }
+    
+    .product-column li:hover {
+        color: #338E29;
+        text-decoration: underline;
+    }
+    
+    .n-title {
+        position: relative;
+        font-size: 48px;
+        font-weight: bold;
+        color: #0C4A87;
+        display: inline-block;
+        margin-bottom: 30px;
+        padding-bottom: 5px;
+        font-family: DIN Alternate Black;
+        font-weight: 900;
+    }
+    
+    .n-title::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 70%;
+        height: 4px;
+        background-color: #0C4A87;
+        border-radius: 2px;
+    }

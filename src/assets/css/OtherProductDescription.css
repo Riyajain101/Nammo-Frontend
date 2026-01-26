@@ -1,0 +1,30 @@
+.detail-container {
+    position: relative;
+    width: 100%;
+    border: 3px solid #083b71;
+    border-radius: 0 0 0 25px;
+    font-family: sans-serif;
+    max-height: 51vh;
+    min-height: 51vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.scroll-inner::-webkit-scrollbar {
+    width: 6px;
+    margin-right: 1px;
+}
+
+.scroll-inner::-webkit-scrollbar-thumb {
+    background-color: #083b71;
+    border-radius: 3px;
+}
+
+.scroll-inner {
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 10px;
+    /* font-family: DIN; */
+    font-weight: 400;
+}
