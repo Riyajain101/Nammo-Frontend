@@ -6,7 +6,6 @@ import nammoLogo from "../../assets/images/NammoLogo.png";
 import homeIconWhite from "../../assets/images/Home.png"; 
 import { useProductContext } from "../../context/ProductContext";
 
-
 const customNavcss = {
   "SMALL CALIBER AMMUNITION": { backgroundColor: "#000000", color: "#ffffff" },
   "MEDIUM CALIBER AMMUNITION": { backgroundColor: "#338E2999", color: "#003764" },
